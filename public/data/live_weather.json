@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:40:33.714574+05:30",
+  "generated_at": "2026-12-06T05:59:44.730235+05:30",
   "source": "Open-Meteo forecast API (model selection supplied by Open-Meteo)",
   "location": {
     "latitude": 20.25,
@@ -7,17 +7,17 @@
     "name": "Bhubaneswar / SOA ITER Campus"
   },
   "current": {
-    "time": "2026-12-05 13:00",
-    "temperature_c": 27.2,
-    "relative_humidity_pct": 52,
-    "heat_index_c": 27.2,
-    "wind_speed_ms": 3.0,
-    "wind_gusts_ms": 14.8,
+    "time": "2026-12-06 05:00",
+    "temperature_c": 18.5,
+    "relative_humidity_pct": 89,
+    "heat_index_c": 18.5,
+    "wind_speed_ms": 6.5,
+    "wind_gusts_ms": 12.2,
     "precipitation_probability": 0,
     "precipitation_mm": 0.0,
-    "cloud_cover_pct": 0,
+    "cloud_cover_pct": 88,
     "surface_pressure_hpa": 1010.8,
-    "pressure_tendency_3h": -3.2,
+    "pressure_tendency_3h": 0.7,
     "thermal_stress": "OK"
   }
 }
