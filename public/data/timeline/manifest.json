@@ -1468,25 +1468,25 @@
     {
       "date": "2026-12-10",
       "file": "timeline/heat_risk_zones_2026-12-10.geojson",
-      "hhsi_max_overall": 37.1,
+      "hhsi_max_overall": 37.3,
       "danger_or_worse_sectors": 0
     },
     {
       "date": "2026-12-11",
       "file": "timeline/heat_risk_zones_2026-12-11.geojson",
-      "hhsi_max_overall": 38.71,
+      "hhsi_max_overall": 38.7,
       "danger_or_worse_sectors": 0
     },
     {
       "date": "2026-12-12",
       "file": "timeline/heat_risk_zones_2026-12-12.geojson",
-      "hhsi_max_overall": 39.55,
+      "hhsi_max_overall": 39.73,
       "danger_or_worse_sectors": 0
     },
     {
       "date": "2026-12-13",
       "file": "timeline/heat_risk_zones_2026-12-13.geojson",
-      "hhsi_max_overall": 39.32,
+      "hhsi_max_overall": 39.12,
       "danger_or_worse_sectors": 0
     }
   ]
