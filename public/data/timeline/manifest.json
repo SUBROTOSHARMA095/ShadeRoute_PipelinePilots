@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-13",
+  "today": "2026-12-14",
   "dates": [
     {
       "date": "2026-03-01",
@@ -1492,19 +1492,25 @@
     {
       "date": "2026-12-14",
       "file": "timeline/heat_risk_zones_2026-12-14.geojson",
-      "hhsi_max_overall": 34.15,
+      "hhsi_max_overall": 33.9,
       "danger_or_worse_sectors": 0
     },
     {
       "date": "2026-12-15",
       "file": "timeline/heat_risk_zones_2026-12-15.geojson",
-      "hhsi_max_overall": 33.04,
+      "hhsi_max_overall": 32.7,
       "danger_or_worse_sectors": 0
     },
     {
       "date": "2026-12-16",
       "file": "timeline/heat_risk_zones_2026-12-16.geojson",
-      "hhsi_max_overall": 33.01,
+      "hhsi_max_overall": 32.53,
+      "danger_or_worse_sectors": 0
+    },
+    {
+      "date": "2026-12-17",
+      "file": "timeline/heat_risk_zones_2026-12-17.geojson",
+      "hhsi_max_overall": 33.74,
       "danger_or_worse_sectors": 0
     }
   ]
