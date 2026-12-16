@@ -505,8 +505,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 27.1,
-      "rh_mean_pct": 69.5,
+      "apparent_temp_max": 26.5,
+      "rh_mean_pct": 69.7,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -829,8 +829,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 28.8,
-      "rh_mean_pct": 76.0,
+      "apparent_temp_max": 28.5,
+      "rh_mean_pct": 74.6,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -1153,8 +1153,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 31.4,
-      "rh_mean_pct": 83.2,
+      "apparent_temp_max": 30.8,
+      "rh_mean_pct": 81.5,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -1164,7 +1164,7 @@
         "duration_multiplier": 1.0,
         "danger_window_multiplier": 1.0
       },
-      "clinical_advisory": "🟢 ROUTINE READINESS: Active rainfall and overcast conditions suppress acute solar heat-health presentations. Maintain routine operations.",
+      "clinical_advisory": "🟢 ROUTINE READINESS: Mild/normal thermal conditions. Maintain standard triage operations and routine hydration guidance.",
       "facility_projections": {
         "soa_student_health_centre": {
           "facility_name": "SOA ITER Student Health Centre",
@@ -1477,8 +1477,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 27.1,
-      "rh_mean_pct": 76.3,
+      "apparent_temp_max": 26.3,
+      "rh_mean_pct": 71.8,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
