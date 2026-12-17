@@ -490,7 +490,7 @@
     },
     "2026-12-17": {
       "date": "2026-12-17",
-      "heatwave_probability": 0.001,
+      "heatwave_probability": 0.003,
       "is_heatwave": false,
       "consecutive_day_index": 0,
       "alert_level": "Routine Operations",
@@ -829,8 +829,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 31.2,
-      "rh_mean_pct": 81.3,
+      "apparent_temp_max": 30.8,
+      "rh_mean_pct": 80.8,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -856,7 +856,7 @@
           "capacity_beds": 8,
           "capacity_pressure_ratio": 0.0,
           "capacity_action_status": "NORMAL_OPERATIONS",
-          "capacity_action_command": "🟢 ROUTINE READINESS: Monsoon rainfall and cloud cover suppress acute heat presentations. Maintain routine operations.",
+          "capacity_action_command": "🟢 ROUTINE READINESS: Maintain standard summer ORT corner and vital monitoring.",
           "syndromic_breakdown": {
             "direct_heat_illness": {
               "label": "Direct Heat Illness (Sunstroke, Heat Exhaustion, Syncope)",
@@ -929,7 +929,7 @@
           "capacity_beds": 15,
           "capacity_pressure_ratio": 0.0,
           "capacity_action_status": "NORMAL_OPERATIONS",
-          "capacity_action_command": "🟢 ROUTINE READINESS: Monsoon rainfall and cloud cover suppress acute heat presentations. Maintain routine operations.",
+          "capacity_action_command": "🟢 ROUTINE READINESS: Maintain standard summer ORT corner and vital monitoring.",
           "syndromic_breakdown": {
             "direct_heat_illness": {
               "label": "Direct Heat Illness (Sunstroke, Heat Exhaustion, Syncope)",
@@ -1002,7 +1002,7 @@
           "capacity_beds": 30,
           "capacity_pressure_ratio": 0.0,
           "capacity_action_status": "NORMAL_OPERATIONS",
-          "capacity_action_command": "🟢 ROUTINE READINESS: Monsoon rainfall and cloud cover suppress acute heat presentations. Maintain routine operations.",
+          "capacity_action_command": "🟢 ROUTINE READINESS: Maintain standard summer ORT corner and vital monitoring.",
           "syndromic_breakdown": {
             "direct_heat_illness": {
               "label": "Direct Heat Illness (Sunstroke, Heat Exhaustion, Syncope)",
@@ -1075,7 +1075,7 @@
           "capacity_beds": 1750,
           "capacity_pressure_ratio": 0.0,
           "capacity_action_status": "NORMAL_OPERATIONS",
-          "capacity_action_command": "🟢 ROUTINE READINESS: Monsoon rainfall and cloud cover suppress acute heat presentations. Maintain routine operations.",
+          "capacity_action_command": "🟢 ROUTINE READINESS: Maintain standard summer ORT corner and vital monitoring.",
           "syndromic_breakdown": {
             "direct_heat_illness": {
               "label": "Direct Heat Illness (Sunstroke, Heat Exhaustion, Syncope)",
@@ -1153,8 +1153,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 26.2,
-      "rh_mean_pct": 69.6,
+      "apparent_temp_max": 25.8,
+      "rh_mean_pct": 70.4,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -1462,7 +1462,7 @@
     },
     "2026-12-20": {
       "date": "2026-12-20",
-      "heatwave_probability": 0.001,
+      "heatwave_probability": 0.0,
       "is_heatwave": false,
       "consecutive_day_index": 0,
       "alert_level": "Routine Operations",
@@ -1477,8 +1477,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 25.9,
-      "rh_mean_pct": 65.9,
+      "apparent_temp_max": 25.4,
+      "rh_mean_pct": 62.8,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
