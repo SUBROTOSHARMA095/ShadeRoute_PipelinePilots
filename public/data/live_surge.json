@@ -505,8 +505,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 29.9,
-      "rh_mean_pct": 82.1,
+      "apparent_temp_max": 29.7,
+      "rh_mean_pct": 82.6,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -829,8 +829,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 29.7,
-      "rh_mean_pct": 81.3,
+      "apparent_temp_max": 29.0,
+      "rh_mean_pct": 80.7,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -1153,8 +1153,8 @@
       "surge_multiplier": 1.0,
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
-      "apparent_temp_max": 32.2,
-      "rh_mean_pct": 82.4,
+      "apparent_temp_max": 31.8,
+      "rh_mean_pct": 78.9,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
@@ -1478,7 +1478,7 @@
       "heatwave_surge_percent": 0.0,
       "humidity_heat_surge_percent": 0.0,
       "apparent_temp_max": 31.6,
-      "rh_mean_pct": 80.5,
+      "rh_mean_pct": 78.3,
       "model_components": {
         "alert_beta": 0.0,
         "consecutive_multiplier": 1.0,
